@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>СтройДом</title>
+      <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <p class="logo">СтройДом</p>
+      <nav class="navigation">
+        <a href="#services">Наши услуги</a>
+        <a href="#about">О компании</a>
+        <a href="#portfolio">Наши работы</a>
+        <a href="#contact_form">Форма заявки</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="Hero">
+        <h1 class="main_heading">Строим дома под ключ</h1>
+        <img
+          src="./img/main-house.jpg"
+          alt="Белый котедж с панарамными окнами"
+        />
+        <p>
+          От проектирования до сдачи готового дома. Качество, надёжность и
+          соблюдение сроков.
+        </p>
+        <a href="#contact_form">Получить консультацию</a>
+      </section>
+
+      <section id="services" class="services">
+        <h2>Наши услуги</h2>
+
+        <article class="Construction">
+          <img
+            src="./img/house.jpg"
+            alt="Недостроенный кирпичный дом, рядом с ним лежат доски и кирпичи"
+          />
+          <h3>Строительство</h3>
+          <p>Строительство частных домов под ключ.</p>
+        </article>
+
+        <article class="Repair">
+          <img
+            src="./img/room.jpg"
+            alt="Комнота в которой находятся диван, в центре круглый стол, на стене телевизор и книжные полки, на дальней стене большая стеклянная дверь"
+          />
+          <h3>Ремонт</h3>
+          <p>Комплексный ремонт домов и квартир.</p>
+        </article>
+
+        <article class="Design">
+          <img
+            src="./img/drawing.jpg"
+            alt="Листы бумаги с чертежами домов, так же на них лежат карандаш и линейка"
+          />
+          <h3>Проектирование</h3>
+          <p>Разработка индивидуальных проектов.</p>
+        </article>
+      </section>
+
+      <section id="about" class="about">
+        <h2>О компании</h2>
+        <p>
+          Более 10 лет мы строим комфортные и надёжные дома для наших клиентов.
+        </p>
+        <p>10+ лет опыта · 150+ проектов</p>
+        <img
+          src="./img/team.jpg"
+          alt="Команда строителей в желтых светоотражателных желетах и оранжевых касках"
+        />
+      </section>
+
+      <section id="portfolio" class="portfolio">
+        <h2>Наши работы</h2>
+        <article class="120">
+          <img
+            src="./img/house-120.jpg"
+            alt="Белый одноэтажный дом с горажем"
+          />
+          <h3>Дом 120 м²</h3>
+        </article>
+
+        <article class="180">
+          <img
+            src="./img/house-180.jpg"
+            alt="Котедж с черной кришей и коричневой кирпичной облицовкой"
+          />
+          <h3>Коттедж 180 м²</h3>
+        </article>
+
+        <article class="95">
+          <img src="./img/house-95.jpg" alt="Деревянный дом рядом с березой" />
+          <h3>Дом 95 м²</h3>
+        </article>
+      </section>
+
+      <section id="contact_form" class="contact_form">
+        <h2>Оставить заявку</h2>
+        <p>Мы свяжемся с вами и обсудим ваш проект.</p>
+        <form action="#" method="post">
+          <label for="name">Ваше имя *</label>
+          <input
+            id="name"
+            name="name"
+            class="name"
+            type="text"
+            placeholder="Введите имя"
+            required
+          />
+          <label for="tel">Телефон *</label>
+          <input
+            id="tel"
+            name="tel"
+            class="tel"
+            type="tel"
+            placeholder="+7 (___) ___-__-__"
+            required
+          />
+
+          <input
+            id="checkbox"
+            type="checkbox"
+            name="checkbox"
+            value="yes"
+            required
+          />
+          <label for="checkbox"
+            >Согласен на обработку персональных данных</label
+          >
+
+          <button class="button" type="submit">Отправить заявку</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <h2>СтройДом</h2>
+      <p><a class="num" href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+      <p><a class="mail" href="mailto:info@example.com">info@example.com</a></p>
+      <p>© 2026 СтройДом. Все права защищены.</p>
+    </footer>
+  </body>
+</html>
