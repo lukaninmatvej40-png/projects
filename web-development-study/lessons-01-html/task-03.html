@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Форма обратной связи</title>
+  </head>
+  <body>
+    <main>
+      <form action="#" method="post">
+        <h1>Оставить заявку</h1>
+        <p>Заполните форму, и наш специалист свяжется с вами.</p>
+
+        <div class="form-group">
+          <label for="name">Ваше имя *</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Введите имя"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Электронная почта *</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="example@mail.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="tel">Номер телефона</label>
+          <input
+            type="tel"
+            name="tel"
+            id="tel"
+            placeholder="+7 (___) ___-__-__"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="services">Выберите услугу</label>
+          <select id="services" name="services">
+            <option selected>Выберете вариант</option>
+            <option value="landing">Разработка лендинга</option>
+            <option value="shop">Разработка интернет-магазина</option>
+            <option value="maintenance">Доработка сайта</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Ваш комментарий</label>
+          <textarea
+            name="comment"
+            id="comment"
+            rows="5"
+            cols="40"
+            placeholder="Расскажите о вашем проекте"
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <input
+            type="checkbox"
+            name="consent"
+            id="checkbox"
+            value="yes"
+            required
+          />
+          <label for="checkbox"
+            >Согласен на обработку персональных данных *</label
+          >
+        </div>
+
+        <div class="form-group">
+          <button class="button" type="submit">Отправить заявку</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
